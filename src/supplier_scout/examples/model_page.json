@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "next": null,
+  "features": [
+    {"id": "SYN-US-0001", "type": "Feature", "geometry": {"type": "Point", "coordinates": [-87.6656, 41.8920]}, "properties": {"name": "SYNTHETIC Westside Machining", "address": "SYNTHETIC address, Chicago, IL", "processing_type": ["Component Manufacturing"]}},
+    {"id": "SYN-US-0002", "type": "Feature", "geometry": {"type": "Point", "coordinates": [-88.0834, 42.0334]}, "properties": {"name": "SYNTHETIC Northwest Assembly", "address": "SYNTHETIC address, Schaumburg, IL", "facility_type": "Final Product Assembly"}},
+    {"id": "SYN-US-0003", "type": "Feature", "geometry": {"type": "Point", "coordinates": [-87.7520, 41.7860]}, "properties": {"name": "SYNTHETIC Midway Works", "address": "SYNTHETIC address, Chicago, IL", "facility_type": "Final Product Assembly|Textile or Material Production"}},
+    {"id": "SYN-US-0004", "type": "Feature", "geometry": {"type": "Point", "coordinates": [-87.9065, 41.9786]}, "properties": {"name": "SYNTHETIC O'Hare Logistics", "address": "SYNTHETIC address, Elk Grove Village, IL", "facility_type": ["Warehousing / Distribution"]}},
+    {"id": "SYN-US-0005", "type": "Feature", "geometry": {"type": "Point", "coordinates": [-95.3698, 29.7604]}, "properties": {"name": "SYNTHETIC Gulf Fabrication", "address": "SYNTHETIC address, Houston, TX", "processing_type": ["Assembly"]}},
+    {"id": "SYN-US-0006", "type": "Feature", "geometry": null, "properties": {"name": "SYNTHETIC No Location", "address": ""}}
+  ]
+}
